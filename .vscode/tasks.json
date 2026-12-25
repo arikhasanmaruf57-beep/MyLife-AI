@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Jalankan pengujian", "type": "npm", "script": "test", "group": "test", "problemMatcher": [] },
+    { "label": "Build ke dist/", "type": "npm", "script": "build", "group": "build", "problemMatcher": [] },
+    { "label": "Periksa environment", "type": "npm", "script": "doctor", "problemMatcher": [] },
+    { "label": "Deploy ke Apps Script", "type": "npm", "script": "deploy", "problemMatcher": [] }
+  ]
+}

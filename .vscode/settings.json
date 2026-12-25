@@ -1,0 +1,17 @@
+{
+  "files.eol": "\n",
+  "files.encoding": "utf8",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "eslint.useFlatConfig": true,
+  "javascript.suggest.autoImports": false,
+  "js/ts.implicitProjectConfig.target": "ES2022",
+  "search.exclude": { "dist": true, "node_modules": true },
+  "files.exclude": { "node_modules": true },
+  "[powershell]": { "files.eol": "\r\n" },
+  "cSpell.language": "en,id"
+}

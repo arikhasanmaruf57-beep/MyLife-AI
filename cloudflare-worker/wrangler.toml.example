@@ -1,0 +1,6 @@
+# Salin menjadi wrangler.toml (file itu diabaikan Git). TIDAK ada secret di file ini.
+# Secret diatur dengan perintah:  npx wrangler secret put NAMA_SECRET
+name = "mylife-ai-proxy"
+main = "worker.mjs"
+compatibility_date = "2025-01-15"
+workers_dev = true

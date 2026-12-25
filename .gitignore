@@ -1,0 +1,22 @@
+# Dependency & hasil build
+node_modules/
+dist/
+*.log
+
+# Konfigurasi pribadi / secret - JANGAN di-commit
+.clasp.json
+.clasprc.json
+.deployment-id
+.env
+.env.*
+!.env.example
+config/config.local.js
+cloudflare-worker/wrangler.toml
+cloudflare-worker/.dev.vars
+.wrangler/
+sheets-templates/
+
+# Sistem
+.DS_Store
+Thumbs.db
+*.zip

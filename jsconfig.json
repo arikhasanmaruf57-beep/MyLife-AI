@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "checkJs": false,
+    "lib": ["ES2022"],
+    "types": ["google-apps-script", "node"]
+  },
+  "include": ["src/**/*.js", "config/**/*.js", "scripts/**/*.js", "tests/**/*.js"],
+  "exclude": ["node_modules", "dist"]
+}
